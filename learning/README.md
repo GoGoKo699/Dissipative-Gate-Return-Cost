@@ -10,7 +10,7 @@ This route connects that physical picture to the complete scientific account. It
 |---|---|---|
 | Connect the physical picture to the result | [Anchor bridge](ANCHOR_BRIDGE.md) | The scientific topic linked at each step |
 | Build an organized understanding of the project | [30-milestone map](MILESTONES.md) | Earlier dependencies and the listed source pointers |
-| Inspect a precise assumption or proof | [Scientific entry point](../science/README.md) | The pure-return law, matching construction, mixed-return law, or consumed-controller construction |
+| Inspect a precise assumption or proof | [Scientific entry point](../science/README.md) | The pure-return law, matching construction, mixed-return spectrum criterion, or consumed-controller construction |
 | Reproduce a calculation or inspect evidence | [Verification guide](../verification/README.md) | The independent channel checks, saved results, and figure generator |
 | Assess what comes from earlier work | [Related-work comparison](../references/RELATED_WORK.md) | The relevant primary source and its stated comparison scope |
 

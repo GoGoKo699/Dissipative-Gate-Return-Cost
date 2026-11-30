@@ -440,7 +440,11 @@ No controller dimension or smallest positive eigenvalue appears in the bound. Th
 
 If $`\beta=I_C/D_C`$, the particular input $`\tau`$ is globally maximally mixed and is stationary automatically under every unital generator. The lower bound therefore applies even if the controller is discarded. This uses only the maximally mixed data input; unitality alone does not keep the controller marginal fixed for every other data input.
 
-The explicit mixed-controller $`Z`$ construction has the stronger property that its controller stays in $`I_C/2`$ for every input. Its separate block calculation gives $`\epsilon\le\pi^2/(4A)`$, with correlations permitted. Thus the inverse-action order is attained for $`Z`$ under exact mixed marginal return. An all-target upper bound under that exact-return promise is not established here.
+The explicit mixed-controller $`Z`$ construction has the stronger property that its controller stays in $`I_C/2`$ for every input. Its separate block calculation gives $`\epsilon\le\pi^2/(4A)`$, with correlations permitted. That example gives a closed-form benchmark with the marginal fixed at every time.
+
+The [general construction](../science/mixed-controller-spectrum.md) starts from the moving dephaser above and deliberately rotates slightly past a half-turn. The extra angle cancels the final transverse Bloch component. Each controller label then follows a classical symmetric swap, whose success can apply a unitary on one label and its inverse on the other. Three dressed and undressed pairs of stages compose the two successful branches into the same gate. Equal initial weights give exact return of the controller marginal at each stage endpoint, even when the data is entangled with a reference.
+
+The stationary-product proof also separates success by spectrum. In an eigenspace of multiplicity one, the dynamics is just a Hermitian-jump channel on the data. Such a channel can approach a unitary only by staying close to the identity, because its determinant loss bounds the total dissipative motion. A Choi-state test converts this into an error floor proportional to the singleton weight. Eigenspaces of larger multiplicity admit the construction by pairing labels and, for odd multiplicities, scheduling the three edges of a final triple. The exact-return promise therefore distinguishes a degenerate spectrum from an arbitrarily close generic splitting.
 
 ## Consumed flags
 
@@ -590,7 +594,7 @@ The anchor's verified section map locates the measurement, open-system, trajecto
 | Lindblad generators and decay rates | A representation-independent generator action, including its factor one-half and reference stability. | [Action accounting](../science/return-law.md#generator-action-and-representation-accounting) |
 | Dephasing and purity decrease | A finite-action displacement inequality and its conversion into an inverse-error return bound. | [Return theorem](../science/return-law.md#finite-action-return-bound) |
 | Qubit motion under a changing dephaser | An operator identity valid on every data input, followed by a second stage that returns the helper approximately. | [Pure helper construction](../science/pure-helper.md) |
-| Multipartite states and local marginals | Stationarity forced by exact mixed return, invariant support, and a weighted projection proof. | [Mixed controller theorem](../science/mixed-controllers.md) |
+| Multipartite states and local marginals | Stationarity forced by exact mixed return, invariant support, and a weighted projection proof. Calibrated endpoint transfer and determinant loss give the spectrum criterion. | [Mixed controller theorem](../science/mixed-controllers.md) and [spectrum criterion](../science/mixed-controller-spectrum.md) |
 | Unobserved branch averages | Protected completion flags, exact channel mixtures, and separate fixed-dimension and growing-dimension rates. | [Consumed flags](../science/consumed-controllers.md) and [fixed dimension](../science/fixed-dimension-controllers.md) |
 
 The difficult universal step is the converse over every allowed schedule and controller dimension. An explicit trajectory or a few successful input states would not establish it. Conversely, the constructions need complete operator identities to show that their error estimates survive arbitrary inputs and references.

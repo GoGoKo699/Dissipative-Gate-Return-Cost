@@ -268,13 +268,15 @@ def check_purity_geometry() -> dict:
 
 def main() -> None:
     from fixed_dimension import run_checks as check_fixed_dimension
+    from mixed_spectrum import run_checks as check_mixed_spectrum
     results={"scope":"Finite independent matrix/ODE checks; general claims are analytical proofs.",
              "pure_helper":check_pure_helper(),"mixed_helper":check_mixed_helper(),
              "consumed_helper":check_consumed_helper(),"purity_geometry":check_purity_geometry(),
-             "fixed_dimension":check_fixed_dimension()}
+             "fixed_dimension":check_fixed_dimension(),
+             "mixed_controller_spectrum":check_mixed_spectrum()}
     out=ROOT/'verification'/'results.json'
     out.write_text(json.dumps(results,indent=2)+'\n')
-    print('PASS: pure-helper full Choi evolution, mixed-controller blocks, exchange flags, fixed-dimensional rotating flags, and purity geometry.')
+    print('PASS: pure-helper full Choi evolution, mixed-controller blocks and spectra, exchange flags, fixed-dimensional rotating flags, and purity geometry.')
     print('The pure-helper Choi distance is a finite diagnostic, not a numerical diamond-norm certificate.')
     print(f'Results written to {out.relative_to(ROOT)}')
 

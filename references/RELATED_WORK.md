@@ -1,6 +1,6 @@
 # Related work and the scope of the contribution
 
-The contribution is a return-sensitive action law within deterministic, unmonitored Hermitian-jump control. It combines a dimension-independent converse for approximately returned pure controllers, a weighted converse for exactly returned mixed marginals, matching constructions where stated, and explicit faster gates with controllers that may change. The proofs do not introduce Zeno gates, catalytic correlations, or dissipative completion flags as new concepts.
+The contribution is a return-sensitive action law within deterministic, unmonitored Hermitian-jump control. It combines a dimension-independent converse for approximately returned pure controllers, a weighted converse for exactly returned mixed marginals, matching constructions for every fixed target on compatible controller spectra, and explicit faster gates with controllers that may change. The proofs do not introduce Zeno gates, catalytic correlations, or dissipative completion flags as new concepts.
 
 The comparisons below concern the stated models and the inspected results. They are not an exhaustive priority certification. The bibliography is in [references.bib](references.bib); the full model and limits are in the [scientific overview](../science/README.md).
 
@@ -41,6 +41,8 @@ Here a pure unentangled input attains $`s(U)`$, the identity-reference infidelit
 
 **Lie and Jeong (2021)** provide a structural predecessor for marginally returned catalysts: Proposition 5 and the proof of Theorem 8 connect compatible unitary transformations, maximally mixed inputs, and the catalyst's spectral structure. The [mixed-controller proof](../science/mixed-controllers.md) credits this antecedent. Its additional step is a stationary-product implication for the whole Hermitian-jump trajectory, followed by a weighted norm that yields a spectrum-independent action bound. [Primary article](https://doi.org/10.1103/PhysRevResearch.3.043089).
 
+The [spectrum criterion](../science/mixed-controller-spectrum.md) uses this structure in a restricted dynamical model. On a simple controller eigenvalue, the allowed data-only dynamics follows a path of Hilbert–Schmidt contractions. **Wolf and Cirac (2008)** develop the determinant of a channel as an invariant for divisible dynamics. Their determinant formula supplies an ingredient of the present speed-versus-determinant estimate. Combining that estimate with the stationary-product identity and a linear Choi witness gives the singleton-weight obstruction. The calibrated return construction uses the same moving dephasing primitive as the earlier Zeno work, with a finite-angle endpoint condition and a factorization that applies the target on every successful controller label. [Wolf–Cirac primary text](https://arxiv.org/abs/math-ph/0611057).
+
 The operational promise matters. Exact local return can coexist with correlations, so it is weaker than restoration of a purification or independence from past outputs. The lower bound established here permits such correlations. It does not extend, without further work, to arbitrary approximately returned mixed controllers whose spectra and dimensions vary with accuracy.
 
 ## Dissipative flags and monitored retries
@@ -72,6 +74,6 @@ The earlier [Dephasing-Control-Geometry](https://github.com/GoGoKo699/Dephasing-
 
 ## Comparison limits
 
-The review used the primary statements and load-bearing derivations cited above, with literature checked through November 4, 2026. The newer bosonic extension by Garcia-Nila, Lanka, and Brun, arXiv:2608.11369, was located at the abstract level; its full text was not available during this comparison. No theorem-level exclusion of that source is claimed. [Primary record](https://arxiv.org/abs/2608.11369).
+The review used the primary statements and load-bearing derivations cited above, with the spectral comparison updated November 30, 2026. The newer bosonic extension by Garcia-Nila, Lanka, and Brun, arXiv:2608.11369, was located at the abstract level; its full text was not available during this comparison. No theorem-level exclusion of that source is claimed. [Primary record](https://arxiv.org/abs/2608.11369).
 
 The supported scientific statement rests on the proofs and explicit channel identities, not on an assertion that every related paper has been excluded. Optimal coefficients, arbitrary approximate mixed return, optimal fixed-dimension disposable scaling, and an unrestricted disposable-controller lower bound remain outside the established claims.

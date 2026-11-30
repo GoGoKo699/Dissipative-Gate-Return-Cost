@@ -264,19 +264,19 @@ Throughout, $`S`$ is the data system, $`C`$ the supplied controller, and $`R`$ a
 
 **Source pointers:** W&M §3.6 and A.1, through [exact mixed marginal return](ANCHOR_BRIDGE.md#exact-mixed-marginal-return); [weighted inequality and data projection](../science/mixed-controllers.md) and [maximally mixed-controller consequence](../science/mixed-controllers.md#4-initially-maximally-mixed-controllers-may-be-discarded-and-still-obey-the-bound).
 
-### M19. A matching exactly returned mixed-state example
+### M19. The controller spectrum determines exact-return feasibility
 
 **Phase:** Narrative/innovation.
 
-**Central question:** How can a maximally mixed helper mediate a phase gate while its marginal remains fixed?
+**Central question:** Which controller spectra can mediate an arbitrary gate while the controller marginal returns exactly?
 
-**Understanding target:** Identify why the diagonal data blocks preserve $`I_C/2`$ at every time, while the off-diagonal block follows a rotating two-dimensional equation. Relate its exact channel to the inverse-action error for $`Z`$ and distinguish this matching example from an upper bound for every target unitary.
+**Understanding target:** Explain the special $`Z`$ benchmark, then follow the calibrated dephasing transfer and the composition giving a general target on two equally weighted controller levels. Extend the construction to odd multiplicities. Use the determinant loss on a singleton eigenspace and the linear Choi-projector witness to obtain a spectrum-dependent error floor.
 
-**Dependencies and story role:** M15, M17, and M18. Completes the mixed-return comparison for a specified nontrivial gate.
+**Dependencies and story role:** M15, M17, and M18. Turns the stationary-product restriction into an attainability criterion and completes the exact mixed-return comparison.
 
-**Conceptual connection:** An unchanged local marginal can coexist with correlations that carry the gate's dynamics.
+**Conceptual connection:** Equal controller eigenvalues permit coherent transfer within their shared eigenspace. Exact return makes a simple eigenvalue a data-only sector, even when its weight is small.
 
-**Source pointers:** W&M §4.6 and A.2, through [exact mixed marginal return](ANCHOR_BRIDGE.md#exact-mixed-marginal-return); [exact two-dimensional equation](../science/mixed-controllers.md#exact-two-dimensional-equation) and [finite-action asymptotics](../science/mixed-controllers.md#finite-action-estimate-and-asymptotics).
+**Source pointers:** W&M §4.6 and A.2, through [exact mixed marginal return](ANCHOR_BRIDGE.md#exact-mixed-marginal-return). See the [spectrum theorem](../science/mixed-controller-spectrum.md) and the [closed-form Z benchmark](../science/mixed-controllers.md#exact-two-dimensional-equation).
 
 ### M20. A Hermitian exchange with a completion flag
 
@@ -410,7 +410,7 @@ Throughout, $`S`$ is the data system, $`C`$ the supplied controller, and $`R`$ a
 
 **Central question:** Which changes of promise or resources require a new theorem?
 
-**Understanding target:** Locate the limits concerning approximate mixed return, general-target exact mixed-return upper bounds, fixed-dimension exponential accuracy, and unrestricted disposable converses. Recognize how Hamiltonian assistance, monitored stopping, resets, or uncharged coupling synthesis change the task, and why a generic no-jump branch need not implement the identity.
+**Understanding target:** Locate the limits concerning approximate mixed return, exact calibration of the constructed endpoint, fixed-dimension exponential accuracy, and unrestricted disposable converses. Recognize how Hamiltonian assistance, monitored stopping, resets, or uncharged coupling synthesis change the task, and why a generic no-jump branch need not implement the identity.
 
 **Dependencies and story role:** M10, M18, M19, M22, M25, M26, and M28. Defines the boundary around the completed comparison and its remaining scientific questions.
 
@@ -424,7 +424,7 @@ Throughout, $`S`$ is the data system, $`C`$ the supplied controller, and $`R`$ a
 
 **Central question:** What is established about accurate dissipative gates once the controller contract is specified?
 
-**Understanding target:** Assemble the optimal pure joint-return order for every nontrivial target, the spectrum-independent exact mixed-return bound with a matching $`Z`$ example, and the consumed-controller upper bounds at fixed and increasing dimension. Interpret the comparison through complete-channel guarantees, explicit initial resources, entropy, attribution, and the unresolved frontiers.
+**Understanding target:** Assemble the optimal pure joint-return order for every nontrivial target, the spectrum-independent exact mixed-return action bound and its attainability criterion, and the consumed-controller upper bounds at fixed and increasing dimension. Interpret the comparison through complete-channel guarantees, explicit initial resources, entropy, attribution, and the unresolved frontiers.
 
 **Dependencies and story role:** M16, M19, M22, and M25–M29, with their earlier dependencies. Integrates the narrative phase into the project's full scientific account.
 
