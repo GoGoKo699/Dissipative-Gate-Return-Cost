@@ -6,7 +6,7 @@ A finite mixed controller cannot remove the inverse-error action cost when its m
 (s(U)-\epsilon)_+^2\le A\epsilon.
 ```
 
-It is independent of controller dimension and of the nonzero eigenvalues of its initial state. An explicit two-qubit construction attains the inverse-action order for a $`Z`$ gate while returning a maximally mixed controller marginal exactly at every time.
+It is independent of controller dimension and of the nonzero eigenvalues of its initial state. An explicit two-qubit construction attains the inverse-action order for a $`Z`$ gate while returning a maximally mixed controller marginal exactly at every time. The [controller spectrum theorem](mixed-controller-spectrum.md) gives the general-target construction with exact endpoint return and characterizes which supplied spectra allow arbitrarily accurate gates.
 
 The return promise here permits correlations with the data. It differs from approximate **joint** return of a pure controller. The [consumed-controller note](consumed-controllers.md) compares these promises with a construction that changes the supplied pure controller.
 
@@ -364,7 +364,7 @@ In particular,
 \epsilon_A=\frac{\pi^2}{4A}+O(A^{-2})\quad(A\to\infty).
 ```
 
-The target has $`s(Z)=1`$, witnessed by $`|+\rangle`$. Combining (9) and (15) proves the optimal inverse-action **order** for this fixed nontrivial gate among all finite controllers with exact marginal return. Equation (11) establishes an upper bound for $`Z`$; it does not establish an exactly returned mixed-controller construction for every unitary.
+The target has $`s(Z)=1`$, witnessed by $`|+\rangle`$. Combining (9) and (15) proves the optimal inverse-action **order** for this fixed nontrivial gate among all finite controllers with exact marginal return. Equation (11) gives the closed-form $`Z`$ benchmark with return at every time. The [general construction](mixed-controller-spectrum.md#an-arbitrary-gate-on-a-maximally-mixed-pair) uses a separate six-stage schedule and requires exact return at the endpoints.
 
 ## Return, correlations, and structural prior
 

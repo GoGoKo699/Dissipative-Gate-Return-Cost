@@ -424,5 +424,187 @@
     "maximum_full_choi_error": 4.649405860313804e-12,
     "maximum_reduced_choi_error": 4.0309082984434445e-12,
     "all_checks_passed": true
+  },
+  "mixed_controller_spectrum": {
+    "algebraic_factor_checks": 180,
+    "largest_factorization_residual": 7.107487043203064e-15,
+    "reference_entangled_schedules": [
+      {
+        "data_dimension": 2,
+        "controller_eigenvalues": [
+          0.5,
+          0.5
+        ],
+        "stage_duration_at_unit_jump_strength": 32.0,
+        "stages": 6,
+        "factorization_residual": 0.0,
+        "largest_stage_trace_distance": 1.5067635815858046e-13,
+        "largest_controller_marginal_residual": 4.867244616912412e-14,
+        "reference_entangled_joint_half_trace_distance": 0.1387753809919286,
+        "reference_entangled_joint_upper_bound": 0.4328162276349744,
+        "data_choi_infidelity": 0.1387650320645476,
+        "idle_weight": 0
+      },
+      {
+        "data_dimension": 2,
+        "controller_eigenvalues": [
+          0.5,
+          0.5
+        ],
+        "stage_duration_at_unit_jump_strength": 64.0,
+        "stages": 6,
+        "factorization_residual": 0.0,
+        "largest_stage_trace_distance": 1.4563881551905739e-12,
+        "largest_controller_marginal_residual": 1.0027309972020958e-12,
+        "reference_entangled_joint_half_trace_distance": 0.07306280318204436,
+        "reference_entangled_joint_upper_bound": 0.22359323867992154,
+        "data_choi_infidelity": 0.07306137922207379,
+        "idle_weight": 0
+      },
+      {
+        "data_dimension": 2,
+        "controller_eigenvalues": [
+          0.5,
+          0.5
+        ],
+        "stage_duration_at_unit_jump_strength": 128.0,
+        "stages": 6,
+        "factorization_residual": 0.0,
+        "largest_stage_trace_distance": 1.4196578559841557e-12,
+        "largest_controller_marginal_residual": 4.0787146503155884e-13,
+        "reference_entangled_joint_half_trace_distance": 0.03751770407518977,
+        "reference_entangled_joint_upper_bound": 0.11369252947390307,
+        "data_choi_infidelity": 0.037517517067678696,
+        "idle_weight": 0
+      },
+      {
+        "data_dimension": 3,
+        "controller_eigenvalues": [
+          0.5,
+          0.5
+        ],
+        "stage_duration_at_unit_jump_strength": 32.0,
+        "stages": 6,
+        "factorization_residual": 4.997930709674e-16,
+        "largest_stage_trace_distance": 1.9548851239528597e-14,
+        "largest_controller_marginal_residual": 9.110908571501697e-15,
+        "reference_entangled_joint_half_trace_distance": 0.22863541663140494,
+        "reference_entangled_joint_upper_bound": 0.4328162276349744,
+        "data_choi_infidelity": 0.2235094917878918,
+        "idle_weight": 0
+      },
+      {
+        "data_dimension": 3,
+        "controller_eigenvalues": [
+          0.5,
+          0.5
+        ],
+        "stage_duration_at_unit_jump_strength": 64.0,
+        "stages": 6,
+        "factorization_residual": 4.997930709674e-16,
+        "largest_stage_trace_distance": 2.5140996557249404e-14,
+        "largest_controller_marginal_residual": 2.12942067380915e-14,
+        "reference_entangled_joint_half_trace_distance": 0.12587512137048174,
+        "reference_entangled_joint_upper_bound": 0.22359323867992154,
+        "data_choi_infidelity": 0.12203204114196753,
+        "idle_weight": 0
+      },
+      {
+        "data_dimension": 3,
+        "controller_eigenvalues": [
+          0.5,
+          0.5
+        ],
+        "stage_duration_at_unit_jump_strength": 128.0,
+        "stages": 6,
+        "factorization_residual": 4.997930709674e-16,
+        "largest_stage_trace_distance": 4.662337492766738e-14,
+        "largest_controller_marginal_residual": 2.872358021448525e-14,
+        "reference_entangled_joint_half_trace_distance": 0.06622499738478065,
+        "reference_entangled_joint_upper_bound": 0.11369252947390307,
+        "data_choi_infidelity": 0.06386455431381632,
+        "idle_weight": 0
+      },
+      {
+        "data_dimension": 2,
+        "controller_eigenvalues": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "stage_duration_at_unit_jump_strength": 32,
+        "stages": 18,
+        "factorization_residual": 0.0,
+        "largest_stage_trace_distance": 1.8918378662172722e-12,
+        "largest_controller_marginal_residual": 1.7454291627321466e-12,
+        "reference_entangled_joint_half_trace_distance": 0.2392516301193682,
+        "reference_entangled_joint_upper_bound": 1.2984486829049233,
+        "data_choi_infidelity": 0.23694430518740583,
+        "idle_weight": 0
+      },
+      {
+        "data_dimension": 2,
+        "controller_eigenvalues": [
+          0.2,
+          0.2,
+          0.2,
+          0.4
+        ],
+        "stage_duration_at_unit_jump_strength": 32,
+        "stages": 18,
+        "factorization_residual": 0.0,
+        "largest_stage_trace_distance": 2.4191036020384684e-12,
+        "largest_controller_marginal_residual": 8.513781872297046e-13,
+        "reference_entangled_joint_half_trace_distance": 0.2881971508575527,
+        "reference_entangled_joint_upper_bound": 1.443094855690908,
+        "data_choi_infidelity": 0.19447287136647673,
+        "idle_weight": 0.4
+      },
+      {
+        "data_dimension": 2,
+        "controller_eigenvalues": [
+          0.50000001,
+          0.49999999
+        ],
+        "stage_duration_at_unit_jump_strength": 32,
+        "stages": 0,
+        "factorization_residual": 0.0,
+        "largest_stage_trace_distance": 0,
+        "largest_controller_marginal_residual": 0,
+        "reference_entangled_joint_half_trace_distance": 0.3616154319649618,
+        "reference_entangled_joint_upper_bound": 0.3616154319649618,
+        "data_choi_infidelity": 0.13076572063520675,
+        "idle_weight": 1.0
+      }
+    ],
+    "singleton_determinant_checks": [
+      {
+        "data_dimension": 2,
+        "determinant_identity_residual": 3.3306690738754696e-16,
+        "movement": 0.26430914748446765,
+        "generator_speed_budget": 0.30820136280117816,
+        "log_determinant_loss": 0.6164027256023565,
+        "data_choi_infidelity": 0.5689812010378381,
+        "analytic_choi_infidelity_floor": 0.001616342510016833
+      },
+      {
+        "data_dimension": 3,
+        "determinant_identity_residual": 6.661338147750939e-16,
+        "movement": 0.2448504932785821,
+        "generator_speed_budget": 0.3632731329237111,
+        "log_determinant_loss": 1.109226622032619,
+        "data_choi_infidelity": 0.8957713799855619,
+        "analytic_choi_infidelity_floor": 0.0003010573866844693
+      },
+      {
+        "data_dimension": 5,
+        "determinant_identity_residual": 0.0,
+        "movement": 0.36168380608755657,
+        "generator_speed_budget": 0.5314769189749736,
+        "log_determinant_loss": 3.2734905202561206,
+        "data_choi_infidelity": 0.6361582453362395,
+        "analytic_choi_infidelity_floor": 1.38590475220581e-05
+      }
+    ]
   }
 }
