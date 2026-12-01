@@ -7,10 +7,10 @@ An exact marginal return condition blocks accurate gates when the supplied contr
 Fix a data dimension $`d\ge2`$ and a target unitary channel $`\mathcal U(\rho)=U\rho U^\dagger`$ distinct from the identity. The supplied controller state is $`\beta=(I+\Delta Z)/2`$ in its known eigenbasis, with gap $`0\le\Delta\le1`$. The allowed evolution and action $`A=\int_0^T\alpha(t)dt`$ are [as before](mixed-controllers.md#model-action-and-error), with $`\alpha(t)=\tfrac12\|\mathcal L_t\|_{2\to2}`$. Set
 
 ```math
-\mathcal E(\rho)=\operatorname{Tr}_C\Phi_T(\rho\otimes\beta),\qquad
+\mathcal E(\rho)=\mathrm{Tr}_C\Phi_T(\rho\otimes\beta),\qquad
 \epsilon=\tfrac12\|\mathcal E-\mathcal U\|_\diamond,\qquad
 r_{\mathrm{mix}}=\tfrac12\left\|
-\operatorname{Tr}_S\Phi_T(I_S/d\otimes\beta)-\beta
+\mathrm{Tr}_S\Phi_T(I_S/d\otimes\beta)-\beta
 \right\|_1.
 ```
 
@@ -26,17 +26,17 @@ The constants are uniform over $`\Delta`$ and $`r`$. The same law holds if the c
 
 ## 1. Marginal tolerance bounds purity loss
 
-Write $`N=2d`$ for the joint dimension and set $`\tau=I_S/d\otimes\beta`$, $`\omega_t=\Phi_t(\tau)`$, and $`F=\operatorname{Tr}(\tau^2)-\operatorname{Tr}(\omega_T^2)`$. For $`E=\omega_T-\tau`$, put $`E_C=\operatorname{Tr}_S E`$. The identity part of $`\beta`$ vanishes in the cross term because $`E_C`$ is traceless. Hence
+Write $`N=2d`$ for the joint dimension and set $`\tau=I_S/d\otimes\beta`$, $`\omega_t=\Phi_t(\tau)`$, and $`F=\mathrm{Tr}(\tau^2)-\mathrm{Tr}(\omega_T^2)`$. For $`E=\omega_T-\tau`$, put $`E_C=\mathrm{Tr}_S E`$. The identity part of $`\beta`$ vanishes in the cross term because $`E_C`$ is traceless. Hence
 
 ```math
-0\le F=-2\operatorname{Tr}(\tau E)-\|E\|_2^2
-=-\frac{\Delta}{d}\operatorname{Tr}(Z E_C)-\|E\|_2^2
+0\le F=-2\mathrm{Tr}(\tau E)-\|E\|_2^2
+=-\frac{\Delta}{d}\mathrm{Tr}(Z E_C)-\|E\|_2^2
 \le\frac{2\Delta r_{\mathrm{mix}}}{d}.
 ```
 
 The factor $`\Delta`$ is important: near the maximally mixed controller, a given marginal error permits proportionally less purity loss.
 
-For $`K_t=-\mathcal L_t\succeq0`$ on Hilbert–Schmidt space, define $`f_t=-\tfrac d{dt}\operatorname{Tr}(\omega_t^2)=\sum_j\|[L_j(t),\omega_t]\|_2^2`$. As $`K_t^2\preceq\|K_t\|_{2\to2}K_t`$, it follows that $`\|\dot\omega_t\|_2^2\le\alpha(t) f_t`$. In particular the entire path has length at most
+For $`K_t=-\mathcal L_t\succeq0`$ on Hilbert–Schmidt space, define $`f_t=-\tfrac d{dt}\mathrm{Tr}(\omega_t^2)=\sum_j\|[L_j(t),\omega_t]\|_2^2`$. As $`K_t^2\preceq\|K_t\|_{2\to2}K_t`$, it follows that $`\|\dot\omega_t\|_2^2\le\alpha(t) f_t`$. In particular the entire path has length at most
 
 ```math
 \int_0^T\|\dot\omega_t\|_2\,dt\le\sqrt{AF}.
@@ -59,12 +59,12 @@ Use the parallel transport $`\dot W_t=[\dot P_t,P_t]W_t`$, $`W_0=I`$. Its genera
 First center each Hermitian jump by subtracting its scalar trace part. This leaves the generator and every commutator unchanged. In a Hilbert–Schmidt operator basis, the trace of the double-commutator generator gives
 
 ```math
-\sum_j\|L_j\|_\infty^2\le\sum_j\operatorname{Tr}(L_j^2)
-=\frac{\operatorname{Tr}_{\mathrm{HS}} K_t}{N}
+\sum_j\|L_j\|_\infty^2\le\sum_j\mathrm{Tr}(L_j^2)
+=\frac{\mathrm{Tr}_{\mathrm{HS}} K_t}{N}
 \le2N\alpha(t).
 ```
 
-Here the trace identity follows by expanding each $`[L_j,[L_j,\cdot]]/2`$: its superoperator trace is $`N\operatorname{Tr}(L_j^2)-(\operatorname{Tr}L_j)^2`$. In the transported frame write $`\widetilde L_j=W_t^\dagger L_j W_t=D_j+O_j`$, with $`D_j`$ block diagonal relative to $`P_0`$ and $`O_j`$ off-diagonal. The spectral-gap argument applied to the off-diagonal entries of the jumps gives
+Here the trace identity follows by expanding each $`[L_j,[L_j,\cdot]]/2`$: its superoperator trace is $`N\mathrm{Tr}(L_j^2)-(\mathrm{Tr}L_j)^2`$. In the transported frame write $`\widetilde L_j=W_t^\dagger L_j W_t=D_j+O_j`$, with $`D_j`$ block diagonal relative to $`P_0`$ and $`O_j`$ off-diagonal. The spectral-gap argument applied to the off-diagonal entries of the jumps gives
 
 ```math
 \sum_j\|O_j\|_\infty^2\le\sum_j\|O_j\|_2^2
