@@ -2,7 +2,7 @@
 
 How much dissipative action does an accurate quantum gate require when the controller must be returned? This repository gives a dimension-independent lower bound and explicit constructions in one control model: a predetermined sequence of Hermitian Lindblad jumps, with zero Hamiltonian and unobserved bath outcomes.
 
-For an initially pure controller that is approximately returned together with the gate output, the optimal action is proportional to the inverse error. The same lower bound holds for an arbitrary finite mixed controller whose marginal is returned exactly. Whether it is attainable depends on the controller spectrum. Every positive eigenvalue must have multiplicity at least two, and a single maximally mixed qubit suffices for any fixed target gate. Allowing an initialized pure controller to change its state gives a different accuracy dependence: a fixed qutrit achieves inverse-square error in the action, and a growing flag register achieves exponential error suppression. All gate errors are complete-channel distances, so the guarantees include inputs entangled with a reference.
+For an initially pure controller that is approximately returned together with the gate output, the optimal action is proportional to the inverse error. The same lower bound holds for an arbitrary finite mixed controller whose marginal is returned exactly. Whether it is attainable depends on the controller spectrum. Every positive eigenvalue must have multiplicity at least two, and a single maximally mixed qubit suffices for any fixed target gate. For any supplied qubit controller of spectral gap $`\Delta`$, approximate marginal return within $`r`$ requires action of order $`\max\{1,\Delta/r\}`$ at a fixed sufficiently small gate error. Allowing an initialized pure controller to change its state gives a different accuracy dependence: a fixed qutrit achieves inverse-square error in the action, and a growing flag register achieves exponential error suppression. All gate errors are complete-channel distances, so the guarantees include inputs entangled with a reference.
 
 ## Model and main results
 
@@ -22,7 +22,7 @@ A=\frac12\int_0^T\|\mathcal L_t\|_{2\to2}\,dt.
 
 Here $`\|\cdot\|_{2\to2}`$ is the induced norm on Hilbert–Schmidt operator space. It is independent of the chosen Hermitian-jump representation. For a supplied list of jumps, $`A\le\int\sum_j\|L_j(t)\|_\infty^2dt`$. Equality holds for the individual stages in the explicit constructions.
 
-For the target $`\mathcal U(\rho)=U\rho U^\dagger`$, define its displacement from doing nothing by $`s(U)=\tfrac12\|\mathcal U-\mathrm{id}\|_\diamond`$. A fixed nontrivial target has $`s(U)\gt 0`$. Under either return contract below, the error obeys
+For the target $`\mathcal U(\rho)=U\rho U^\dagger`$, define its displacement from doing nothing by $`s(U)=\tfrac12\|\mathcal U-\mathrm{id}\|_\diamond`$. A fixed nontrivial target has $`s(U)\gt 0`$. Under approximate pure joint return or exact mixed marginal return, the corresponding error obeys
 
 ```math
 \boxed{(s(U)-\epsilon)_+^2\le A\epsilon.}
@@ -32,6 +32,7 @@ For the target $`\mathcal U(\rho)=U\rho U^\dagger`$, define its displacement fro
 |---|---|---|
 | Pure controller, approximate joint return to its supplied state | Half-diamond distance of the entire data-plus-controller channel from $`\rho\mapsto U\rho U^\dagger\otimes\lvert0\rangle\langle0\rvert`$ | Optimal $`A_{\min}=\Theta_U(\epsilon^{-1})`$ for every fixed nontrivial $`U`$. One controller qubit suffices for the upper bound. |
 | Arbitrary finite mixed controller, exact marginal return | Data-channel half-diamond error; controller correlations are allowed | $`A=\Omega_U(\epsilon^{-1})`$, independent of controller dimension and spectrum. The order is attainable for every fixed nontrivial target exactly when all positive controller eigenvalues have multiplicity at least two. Singleton eigenspaces impose a positive error floor proportional to their total weight. |
+| Supplied qubit controller, approximate marginal return within $`r`$ | Fixed sufficiently small data half-diamond error; the converse only needs return on maximally mixed data | Optimal $`A_{\min}=\Theta_{d,U,\epsilon_0}(\max\{1,\Delta/r\})`$, uniformly in the spectral gap $`\Delta`$ and positive tolerance $`r`$. The construction returns the marginal within $`r`$ on every input. |
 | Pure controller of fixed dimension $`D=m+1`$, allowed to change | Data-channel half-diamond error | Achievable $`\epsilon=O_U(A^{-m})`$ at fixed $`m`$. One qutrit gives $`O(A^{-2})`$. No optimal exponent is asserted. |
 | Pure controller with increasing flag dimension, allowed to change | Data-channel error and joint error relative to a specified changed controller state | Achievable $`A=O_U(\log(1/\epsilon))`$ with $`D=O_U(\log(1/\epsilon))`$. No unrestricted matching converse is asserted. |
 
@@ -39,7 +40,7 @@ The mixed-controller converse needs exact marginal return only on the maximally 
 
 ![Action required by the proved bounds and explicit Z-gate constructions. Returned controllers require inverse-error action, a consumed qutrit has a square-root dependence on inverse error, and the growing flag construction has logarithmic action.](figures/action-accuracy.svg)
 
-The plot uses $`U=Z`$ and $`s(Z)=1`$. The dashed curve is the lower bound for the two return contracts stated in the table. The solid blue curve is the exact mixed-return construction; the dotted curve is a sufficient action bound for approximate pure joint return. The purple curve uses a fixed qutrit. The orange curve uses exchange stages of action one and counts every flag level. The shaded interval brackets the optimal action under exact mixed marginal return; its coefficient is not resolved. [Plot data and reproduction](verification/README.md).
+The plot uses $`U=Z`$ and $`s(Z)=1`$. The dashed curve is the lower bound for the pure joint-return and exact mixed-return contracts in the table. The solid blue curve is the exact mixed-return construction; the dotted curve is a sufficient action bound for approximate pure joint return. The purple curve uses a fixed qutrit. The orange curve uses exchange stages of action one and counts every flag level. The shaded interval brackets the optimal action under exact mixed marginal return; its coefficient is not resolved. [Plot data and reproduction](verification/README.md).
 
 ## Why returning the controller matters
 
@@ -62,8 +63,9 @@ Start with the [model, result map, and physical interpretation](science/README.m
 2. [One helper qubit: a matching complete-channel construction](science/pure-helper.md).
 3. [Exactly returned mixed controllers: weighted proof and an explicit Z gate](science/mixed-controllers.md).
 4. [Controller spectrum criterion and the all-target construction](science/mixed-controller-spectrum.md).
-5. [Consumed flags: an exponential construction and its resource accounting](science/consumed-controllers.md).
-6. [Fixed controller dimension: a hierarchy of attainable error powers](science/fixed-dimension-controllers.md).
+5. [Approximate qubit marginal return: the spectral-gap law](science/approximate-qubit-return.md).
+6. [Consumed flags: an exponential construction and its resource accounting](science/consumed-controllers.md).
+7. [Fixed controller dimension: a hierarchy of attainable error powers](science/fixed-dimension-controllers.md).
 
 The [related-work comparison](references/RELATED_WORK.md) distinguishes the contribution from established Zeno control, fidelity–dissipation bounds, catalytic structure, and dissipative flag constructions. The [bibliography](references/references.bib) records the primary sources.
 

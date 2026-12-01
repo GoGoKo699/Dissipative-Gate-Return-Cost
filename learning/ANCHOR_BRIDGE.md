@@ -446,6 +446,12 @@ The [general construction](../science/mixed-controller-spectrum.md) starts from 
 
 The stationary-product proof also separates success by spectrum. In an eigenspace of multiplicity one, the dynamics is just a Hermitian-jump channel on the data. Such a channel can approach a unitary only by staying close to the identity, because its determinant loss bounds the total dissipative motion. A Choi-state test converts this into an error floor proportional to the singleton weight. Eigenspaces of larger multiplicity admit the construction by pairing labels and, for odd multiplicities, scheduling the three edges of a final triple. The exact-return promise therefore distinguishes a degenerate spectrum from an arbitrarily close generic splitting.
 
+## Approximate qubit marginal return
+
+A split controller qubit has state $`\beta=(I+\Delta Z)/2`$. If its final marginal on maximally mixed data moves by trace distance at most $`r`$, the joint purity can drop by at most $`2\Delta r/d`$. The factor $`\Delta`$ comes from taking the inner product with the traceless part of the initial controller state. The path-length bound then controls how far the two spectral subspaces can move. When their motion is small the dynamics reduces, up to a controlled error, to dephasing entirely within the original controller blocks. The same Choi test used for exact return bounds the gate error of that comparison.
+
+The calibrated schedule from the previous section also works with unequal initial weights. Its six successful swaps return the starting controller label and apply the target to the data. Only an odd number of failed swaps changes the final label, so the marginal defect is the spectral gap times that probability. The [full proof](../science/approximate-qubit-return.md) shows that at fixed sufficiently small gate error the optimal action is proportional to $`\max\{1,\Delta/r\}`$. This holds even if the protocol is tested for controller return only on maximally mixed data.
+
 ## Consumed flags
 
 A controller allowed to change can store the part of an unconditioned evolution on which the gate has already been completed. Let its levels be $`0,1,\ldots,m`$, initially in level zero, and write $`P_j=|j\rangle\langle j|`$ for their projectors. Stage $`j`$ uses the fixed Hermitian jump
@@ -595,6 +601,7 @@ The anchor's verified section map locates the measurement, open-system, trajecto
 | Dephasing and purity decrease | A finite-action displacement inequality and its conversion into an inverse-error return bound. | [Return theorem](../science/return-law.md#finite-action-return-bound) |
 | Qubit motion under a changing dephaser | An operator identity valid on every data input, followed by a second stage that returns the helper approximately. | [Pure helper construction](../science/pure-helper.md) |
 | Multipartite states and local marginals | Stationarity forced by exact mixed return, invariant support, and a weighted projection proof. Calibrated endpoint transfer and determinant loss give the spectrum criterion. | [Mixed controller theorem](../science/mixed-controllers.md) and [spectrum criterion](../science/mixed-controller-spectrum.md) |
+| Spectral subspaces and marginal tolerance | A purity budget controls the moving blocks, while transfer parity matches the action order for a supplied qubit. | [Approximate qubit return](../science/approximate-qubit-return.md) |
 | Unobserved branch averages | Protected completion flags, exact channel mixtures, and separate fixed-dimension and growing-dimension rates. | [Consumed flags](../science/consumed-controllers.md) and [fixed dimension](../science/fixed-dimension-controllers.md) |
 
 The difficult universal step is the converse over every allowed schedule and controller dimension. An explicit trajectory or a few successful input states would not establish it. Conversely, the constructions need complete operator identities to show that their error estimates survive arbitrary inputs and references.
