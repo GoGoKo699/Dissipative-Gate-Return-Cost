@@ -258,7 +258,7 @@ If $`\beta=I_C/D`$, the reference input in (R) is the global maximally mixed sta
 
 Thus an initially maximally mixed controller obeys (9) even if its actual output on other inputs is discarded. The exponential construction in [consumed-controllers.md](consumed-controllers.md) uses an initially pure controller and changes its marginal. Its advantage cannot be attributed to taking a partial trace alone: access to consumable nonuniformity of the initial controller is essential to that construction.
 
-For a general nonuniform $`\beta`$, an approximate marginal-return promise does not imply (3). This proof establishes no dimension-uniform extension to arbitrary approximately returned mixed controllers.
+For a general nonuniform $`\beta`$, an approximate marginal-return promise does not imply (3). For a controller qubit the [approximate-return theorem](approximate-qubit-return.md) instead uses a bound on the whole reference-state path and a spectral comparison.
 
 ## 5. An exact mixed-return $`Z`$ gate with inverse-action error
 

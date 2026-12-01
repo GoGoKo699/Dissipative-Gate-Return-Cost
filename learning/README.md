@@ -10,7 +10,7 @@ This route connects that physical picture to the complete scientific account. It
 |---|---|---|
 | Connect the physical picture to the result | [Anchor bridge](ANCHOR_BRIDGE.md) | The scientific topic linked at each step |
 | Build an organized understanding of the project | [30-milestone map](MILESTONES.md) | Earlier dependencies and the listed source pointers |
-| Inspect a precise assumption or proof | [Scientific entry point](../science/README.md) | The pure-return law, matching construction, mixed-return spectrum criterion, or consumed-controller construction |
+| Inspect a precise assumption or proof | [Scientific entry point](../science/README.md) | The pure-return law, matching construction, mixed-return spectrum criterion, approximate qubit return, or consumed-controller construction |
 | Reproduce a calculation or inspect evidence | [Verification guide](../verification/README.md) | The independent channel checks, saved results, and figure generator |
 | Assess what comes from earlier work | [Related-work comparison](../references/RELATED_WORK.md) | The relevant primary source and its stated comparison scope |
 
@@ -18,7 +18,7 @@ The bridge translates notation, introduces an explicit gate example, and supplie
 
 ## Keep the operational promises separate
 
-An initially pure controller must approximately return jointly with the gate output in the pure-return theorem. The mixed-controller theorem requires exact marginal return and permits final correlations. The consumed-controller constructions allow the supplied pure controller to change; a fixed qutrit and a growing flag register give different resource tradeoffs. The same error symbol therefore always carries its stated output contract.
+An initially pure controller must approximately return jointly with the gate output in the pure-return theorem. The mixed-controller theorem requires exact marginal return and permits final correlations. For approximate qubit marginal return, gate accuracy is fixed and the marginal tolerance is varied separately. The consumed-controller constructions allow the supplied pure controller to change; a fixed qutrit and a growing flag register give different resource tradeoffs. The same error symbol therefore always carries its stated output contract.
 
 Every gate guarantee concerns the complete channel, including input entanglement with an inert reference. A successful transfer of one state and a numerical Choi-state comparison alone do not establish that guarantee. The local proofs explain where the complete-channel statements enter.
 
